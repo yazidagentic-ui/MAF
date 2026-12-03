@@ -32,7 +32,7 @@ dependencies = [
     "opentelemetry-sdk>=1.39.0,<2",
     "opentelemetry-semantic-conventions-ai>=0.4.13,<0.4.14",
     # connectors and functions
-    "openai>=1.99.0,<3",
+    "openai>=3.60.0,<4",
     "azure-identity>=1,<2",
     "azure-ai-projects>=2.0.0,<3.0",
     "mcp[ws]>=1.24.0,<2",
