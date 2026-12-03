@@ -33,7 +33,7 @@ gaia = [
   "tqdm>=4.60.0",
   "huggingface-hub>=0.20.0",
   "orjson>=3.10.7,<4",
-  "pyarrow>=18.0.0",  # For reading parquet files
+  "pyarrow>=25.0.1",  # For reading parquet files
 ]
 
 # Lightning RL training module dependencies
