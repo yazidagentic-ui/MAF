@@ -38,7 +38,7 @@ dev = [
     "pytest-timeout==2.4.0",
     "pytest-retry==1.7.0",
     "mypy==1.19.1",
-    "pyright==1.1.408",
+    "pyright==1.1.414",
     #tasks
     "poethepoet==0.42.1",
     "rich==13.7.1",
