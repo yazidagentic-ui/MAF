@@ -29,7 +29,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "uv==0.10.9",
-    "flit==3.12.0",
+    "flit==4.2.0",
     "ruff==0.15.5",
     "pytest==9.0.2",
     "pytest-asyncio==1.3.0",
